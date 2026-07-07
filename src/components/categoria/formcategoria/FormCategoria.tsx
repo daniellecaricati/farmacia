@@ -67,26 +67,26 @@ function FormCategoria() {
         onSubmit={gerarNovaCategoria}
       >
         <div className="flex flex-col gap-2">
-          <label htmlFor="nome">Nome da Categoria</label>
+          <label htmlFor="nome" className="font-bold text-slate-800">Nome da Categoria</label>
 
           <input
             type="text"
             placeholder="Nome"
             name="nome"
-            className="border-2 border-slate-700 rounded p-2"
+            className="border-2 border-slate-700 rounded p-2 font-bold text-slate-700"
             value={categoria.nome}
             onChange={atualizarEstado}
           />
         </div>
 
         <div className="flex flex-col gap-2">
-          <label htmlFor="descricao">Descrição</label>
+          <label htmlFor="descricao" className="font-bold text-slate-800">Descrição</label>
 
           <input
             type="text"
             placeholder="Descrição"
             name="descricao"
-            className="border-2 border-slate-700 rounded p-2"
+            className="border-2 border-slate-700 rounded p-2 font-bold text-slate-700"
             value={categoria.descricao}
             onChange={atualizarEstado}
           />
