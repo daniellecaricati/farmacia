@@ -20,6 +20,9 @@ function Navbar() {
             Categorias
           </Link>
 
+          <Link to="/cadastrarCategoria" className="hover:text-cyan-300">
+            Nova Categoria
+          </Link>
         </div>
 
       </div>
